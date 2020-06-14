@@ -23,5 +23,4 @@ Esta estructura se encarga de la administración de los VSPtr, donde está const
 
 También se encarga de enviar la información a un servidor y a la extensión.
 
-## Hash
 
